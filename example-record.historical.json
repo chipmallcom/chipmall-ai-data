@@ -1,0 +1,95 @@
+{
+  "_comment": "DRAFT / NOT LIVE / HISTORICAL EXAMPLE ONLY. This is not current stock. Do not publish as live inventory.",
+  "is_historical": true,
+  "mpn": "9001-38121C00A",
+  "manufacturer": "WingTAT",
+  "category": "DIN41612 Connectors",
+  "package": "Plugin,P=2.54mm",
+  "packaging": "Box-packed",
+  "stock_qty": 51,
+  "currency": "USD",
+  "price_breaks": [
+    {
+      "qty": 1,
+      "price": "0.94886",
+      "currency": "USD"
+    },
+    {
+      "qty": 10,
+      "price": "0.78461",
+      "currency": "USD"
+    },
+    {
+      "qty": 30,
+      "price": "0.69494",
+      "currency": "USD"
+    },
+    {
+      "qty": 117,
+      "price": "0.59309",
+      "currency": "USD"
+    }
+  ],
+  "offers": [
+    {
+      "qty": 51,
+      "price_breaks": [
+        {
+          "qty": 1,
+          "price": "0.94886",
+          "currency": "USD"
+        },
+        {
+          "qty": 10,
+          "price": "0.78461",
+          "currency": "USD"
+        },
+        {
+          "qty": 30,
+          "price": "0.69494",
+          "currency": "USD"
+        },
+        {
+          "qty": 117,
+          "price": "0.59309",
+          "currency": "USD"
+        }
+      ],
+      "note": "该历史记录只有一行库存与阶梯价；官网详情页若有多条供货，正式数据应全部列入 offers。"
+    }
+  ],
+  "rohs": "Yes",
+  "eccn": "-",
+  "specs": [
+    [
+      "Mfr.Part.#",
+      "9001-38121C00A"
+    ],
+    [
+      "Manufacturer",
+      "WingTAT"
+    ],
+    [
+      "Product Category",
+      "DIN41612 Connectors"
+    ],
+    [
+      "RoHS",
+      "Yes"
+    ],
+    [
+      "ECCN",
+      "-"
+    ],
+    [
+      "Current Rating (Max)",
+      "2A"
+    ]
+  ],
+  "description": "Plugin,P=2.54mm DIN41612 Connectors ROHS",
+  "datasheet_url": "https://doc.chipmall.com/datasheet/rev_2412112321_wingtat-9001-38121c00a_c74170397.pdf",
+  "www_url": "https://www.chipmall.com/products/detail/din41612-connectors_wingtat-9001-38121c00a_c74170397",
+  "data_as_of": "2026-11-03T01:46:13+08:00",
+  "data_as_of_label": "数据截止：2026-11-03 01:46:13（Asia/Shanghai）。历史示例，不是当前库存。",
+  "source": "本地历史文件 /workspace/catalog-work/records.jsonl（scraped_at=2026-11-02T17:46:13Z）。不是已核实的现货/价格接口，也不是 2026-12-01 的当前库存。"
+}

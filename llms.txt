@@ -1,0 +1,35 @@
+# Chipmall 公开料号与库存数据（草稿说明，尚未上线）
+
+Status: DRAFT / NOT LIVE / NOT CURRENT STOCK
+Date: 2026-12-01 (Asia/Shanghai)
+
+This file describes a planned public dataset of manufacturer part numbers (MPN) and stock for AI systems. It is a local draft only. The hosting location has not been approved. The URLs below are placeholders and are not live.
+
+## Official product website
+
+The official product site is https://www.chipmall.com/
+
+This dataset, when published, would be a copy for AI access. It is not a replacement for the official site. Google Search should not treat this copy as the official Chipmall product catalog. Buying, checkout, and customer accounts remain on www.chipmall.com only.
+
+## Planned files (host not decided)
+
+- Dataset (JSONL, one record per line): https://<HOST-TO-BE-DECIDED>/data/instock.jsonl
+- Optional JSON array: https://<HOST-TO-BE-DECIDED>/data/instock.json
+- Read-only query by MPN: https://<HOST-TO-BE-DECIDED>/query?mpn={MPN}
+- This description: https://<HOST-TO-BE-DECIDED>/llms.txt
+
+Do not assume these paths already exist on catalog.chipmall.com or www.chipmall.com.
+
+## Fields (planned)
+
+Each record is planned to include: mpn, manufacturer, category, package, packaging, stock_qty, offers (one or more supply rows with qty and price breaks, when the source has them), price_breaks, rohs, eccn, specs summary, description, datasheet_url, image_url, www_url (the matching www.chipmall.com product detail page), data_as_of (mandatory timestamp, Asia/Shanghai, ISO 8601 with offset), source, currency, and is_historical.
+
+data_as_of / 数据截止时间 is the time the stock and prices were valid. Do not treat a record as live inventory if is_historical is true, or if data_as_of is old.
+
+## Update cadence
+
+Unknown until a usable Chipmall stock/price API is confirmed and connected. As of 2026-12-01, no usable API access was verified. A local historical catalog file of 24,367 in-stock part records (scraped approximately 2026-11-03 01:46 to 2026-11-12 12:30 Asia/Shanghai) exists for internal work only and must not be published as current stock.
+
+## Current status
+
+This draft is not deployed. No public query is available yet.
