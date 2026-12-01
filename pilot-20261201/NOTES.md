@@ -28,7 +28,7 @@
 
 均不低于 60 秒。全程无并行请求。未出现 HTTP 429 / 403 / 503，也没有 Cloudflare「Just a moment」或 `cf-mitigated` 质询页（页面由 Cloudflare 提供，底部会有常规 CDN 脚本，但不是拦截页）。因此没有提前因拦截而停止；是在计划的小规模 4 条完成后主动停下。
 
-产出 4 条本地记录，字段按 `../SPEC.md`。库存和价格均来自**当次打开的详情页**，没有从旧的 24,367 条记录里抄。每条都有 `data_as_of`（Asia/Shanghai，带偏移，取该次请求时间）。`is_historical` 为 `false`（数字来自当次页面），但 `data_as_of_label` 写明这只是本地试点快照，不是实时接口，也未对外发布。`source` 为：`www.chipmall.com 详情页慢速本地同步（非接口）`。数据手册和图片只保留官网原有链接，未下载文件。
+产出 4 条本地记录，字段按 `../SPEC.md`。库存和价格均来自**当次打开的详情页**，没有从旧的 24,367 条记录里抄。每条都有 `data_as_of`（Asia/Shanghai，带偏移，取该次请求时间）。`is_historical` 现已改为 `true`（来自页面快照，不是已核实的实时接口）。`data_as_of_label` 写明这只是本地试点快照，不是实时接口。本仓库里的 `records.jsonl` 用的是改正后的值。`source` 为：`www.chipmall.com 详情页慢速本地同步（非接口）`。数据手册和图片只保留官网原有链接，未下载文件。
 
 ---
 
