@@ -19,6 +19,7 @@
 | `example-record.historical.json` | 一条更早的历史格式示例（2026-11-03），不是当前库存 |
 | `pilot-20261201/` | 2026-12-01 夜间试点 4 条页面快照（records.jsonl 为纠正稿，is_historical 均为 true） |
 | `pilot-20261202/` | 2026-12-02 凌晨续同步 8 条页面快照 |
+| `popular-searches/2026-12-03/` | 2026-12-03 00:44:01（Asia/Shanghai）首页 Popular Searches 快照，70 条 SKU。不是库存，没有价格 |
 
 没有上传官网页面的完整 HTML，以免在 GitHub 上再放一份网页拷贝。
 
@@ -29,6 +30,10 @@
 2026-12-01 23:16–23:21（Asia/Shanghai）：HDC2010YPAR、HR202L、DHT11、BME280。
 
 2026-12-02 01:32–01:41（Asia/Shanghai）：AHT20-F、GXHT3WC、GXHTC3C、CDP-07A、CHR03-3035-S、HIH5030-001、AHT21B、CHR01-2025-S。共 8 次请求，间隔约 71 秒，全部 HTTP 200。使用普通桌面 Chrome 标识，不是搜索引擎标识。
+
+## Popular Searches（2026-12-03）
+
+`popular-searches/2026-12-03/` 是官网首页 Popular Searches 区块在 **2026-12-03 00:44:01（Asia/Shanghai）** 的公开列表快照，共 **70** 条 SKU。`source_type` 为 `www_homepage_popular_searches`。这不是实时库存，也没有价格，不能当现货或下单依据。文件：`records.jsonl`（每行一条）、`records.json`、`NOTES.md`。本仓库仍然不是网站。
 
 ## 不要做的事
 
